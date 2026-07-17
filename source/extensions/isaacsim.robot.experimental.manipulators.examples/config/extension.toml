@@ -43,6 +43,9 @@ name = "isaacsim.robot.experimental.manipulators.examples.interactive.path_plann
 name = "isaacsim.robot.experimental.manipulators.examples.interactive.pick_place"
 
 [[python.module]]
+name = "isaacsim.robot.experimental.manipulators.examples.interactive.groot_pick_place"
+
+[[python.module]]
 name = "isaacsim.robot.experimental.manipulators.examples.interactive.replay_follow_target"
 
 [[python.module]]
