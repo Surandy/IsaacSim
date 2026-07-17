@@ -20,7 +20,9 @@ from __future__ import annotations
 import isaacsim.core.experimental.utils.app as app_utils
 from isaacsim.core.simulation_manager import SimulationManager
 from isaacsim.examples.base.base_sample_experimental import BaseSample
-from isaacsim.robot.experimental.manipulators.examples.franka import FrankaPickPlace
+from isaacsim.robot.experimental.manipulators.examples.groot.groot_pick_place import (
+    FrankaPickPlace,
+)
 
 
 class GrootPickPlaceInteractive(BaseSample):
